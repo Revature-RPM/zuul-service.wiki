@@ -1,1 +1,3 @@
 Welcome to the zuul-service wiki!
+# Overview
+The Zuul service is our gateway that will field all HTTP requests trying to access any of the services in the architecture of this project. Zuul utilizes Spring Security in order to block endpoints unless the user has a JWT (JSON WEB TOKEN). A complete list of these enpoints can be found in the Auth Service Wiki [[HERE|https://github.com/1810-oct08-java-usf/auth-service/wiki]].
